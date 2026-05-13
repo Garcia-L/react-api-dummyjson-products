@@ -1,0 +1,19 @@
+header {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    padding: 5px 25px;
+    background: linear-gradient(#96DEDA, #50C9C3);
+}
+
+.logo {
+    font-size: 1.5em;
+    color: transparent;
+    background: linear-gradient( black, #0e0eba);
+    background-clip: text;
+}
+
+.inputBusqueda {
+    border-radius: 5px;
+    padding: .5em;
+}

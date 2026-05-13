@@ -1,0 +1,20 @@
+.containerApp {
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    min-height: 100vh;
+    gap: 1rem;
+    background-image: radial-gradient(grey 20%, transparent 20%);
+    background-size: 5px 5px; 
+}
+
+.containerProducts {
+    width: 90%;
+    display: grid;
+    margin: 0 auto;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+}
+
+.search {
+    text-align: center;
+}

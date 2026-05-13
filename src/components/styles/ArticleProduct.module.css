@@ -1,0 +1,6 @@
+article {
+    background-color: aliceblue;
+    border: 2px solid black;
+    padding: .5rem;
+    max-width: 300px;
+}
