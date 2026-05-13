@@ -1,16 +1,20 @@
-# React + Vite
+# React: Busqueda de productos y consumo de API 
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Este proyecto es un ejercicio práctico de desarrollo Frontend, desde el consumo de datos de una API externa (DummyJSON).
 
-Currently, two official plugins are available:
+## 🎯 Objetivos del Proyecto
+El propósito de este ejercicio es demostrar el dominio de los Hooks fundamentales de React y la implementación de patrones de optimización para mejorar la experiencia de usuario (UX).
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🛠️ Tecnologías y Conceptos Aplicados
+*   **React (Vite/CDN):** Construcción de interfaces declarativas.
+*   **Debounce Pattern:** Implementación de un temporizador con `setTimeout` dentro de un `useEffect` para reducir la carga de peticiones al servidor.
+*   **Optimización con `useMemo`:** Memorización de filtros para evitar cálculos innecesarios en cada renderizado.
+*   **Gestión de Estados:** Uso de `useState` para controlar datos, estados de carga (loading) y manejo de errores.
+*   **CSS Modules:** Estilos encapsulados para evitar colisiones en el scope global y facilitar la mantenibilidad.
+*   **Asynchronous JavaScript:** Consumo de APIs mediante `fetch` y `async/await` con manejo de excepciones.
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🚀 Características
+- **Búsqueda Inteligente:** El sistema espera a que el usuario deje de escribir para ejecutar el filtro.
+- **Feedback Constante:** Mensajes claros de carga y validación de errores de conexión.
+- **Arquitectura Limpia:** Separación de la lógica de obtención de datos (Services/Utils) de la lógica de los componentes.
+- **Diseño Flexible:** Contenedores con Flexbox centrados que mantienen la alineación de la última fila.
